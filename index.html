@@ -29,7 +29,7 @@
     }
   </script>
   <link rel="stylesheet" href="catalogo.css?v=1">
-  <link rel="stylesheet" href="index.css?v=1">
+  <link rel="stylesheet" href="index.css?v=2">
 </head>
 
 <body class="antialiased selection:bg-white selection:text-black">
@@ -74,50 +74,76 @@
     </div>
   </section>
 
-  <!-- ─── SOBRE A PARKET ─── -->
-<section id="sobre" class="sobre-section">
-  <div class="sobre-content">
-    <span class="eyebrow fade-up">Sobre a Parket</span>
+  <!-- ══════════ SOBRE + PORQUE · seção única sobre o tronco (anéis) ══════════ -->
+  <section id="sobre" aria-label="Sobre a Parket">
+    <div class="sobre-wrap">
 
-    <h2 class="sobre-headline fade-up" style="transition-delay: 0.08s">
-      Meio século transformando madeira em legado.
-    </h2>
+      <header class="sobre-head fade">
+        <span class="eyebrow">Sobre a Parket</span>
+      </header>
 
-    <p class="sobre-text fade-up" style="transition-delay: 0.16s">
-      Há mais de 50 anos, a Parket acredita que a madeira é a linguagem mais autêntica da
-      arquitetura brasileira. Cada projeto que realizamos traduz, com precisão, a visão do
-      arquiteto e a essência natural do material.
-    </p>
+      <div class="sobre-grid">
+        <div class="sobre-col-text">
+          <h2 class="tronco-title fade">
+            Meio século transformando madeira em <span class="accent">legado</span>.
+          </h2>
+          <p class="corpo-text fade">
+            Há mais de 50 anos, a Parket acredita que a madeira é a linguagem mais autêntica da
+            arquitetura brasileira. Cada projeto que realizamos traduz, com precisão, a visão do
+            arquiteto e a essência natural do material.
+          </p>
+          <p class="corpo-text fade">
+            Trabalhamos com madeiras de manejo sustentável, processos industriais de altíssima
+            precisão e uma equipe técnica que entende que cada milímetro faz a diferença. Nosso
+            compromisso é entregar peças que envelhecem com beleza e resistem ao tempo,
+            preservando a mesma elegância do primeiro dia.
+          </p>
 
-    <p class="sobre-text fade-up" style="transition-delay: 0.24s">
-      Trabalhamos com madeiras de manejo sustentável, processos industriais de altíssima
-      precisão e uma equipe técnica que entende que cada milímetro faz a diferença.
-      Nosso compromisso é entregar superfícies que envelhecem com beleza e resistem ao
-      tempo, preservando a mesma elegância do primeiro dia.
-    </p>
-  </div>
-</section>
+          <div class="porque-block">
+            <h2 class="porque-title fade">
+              Por que escolher a <span translate="no" class="notranslate accent">Parket</span>?
+            </h2>
+            <div class="porque-cols">
+              <p class="corpo-text fade">
+                Vivemos em uma era marcada pela velocidade e pelo excesso de informação. Reconhecer a
+                verdadeira qualidade tornou-se cada vez mais raro. A excelência está nos detalhes, na
+                tradição e no cuidado dedicado à criação de cada peça de marcenaria em madeira nobre,
+                desenvolvida para atravessar gerações.
+              </p>
+              <p class="corpo-text fade">
+                Valorizar o conhecimento, o trabalho artesanal e a qualidade é preservar a autenticidade,
+                a beleza e a durabilidade. Escolher a <span translate="no" class="notranslate">Parket</span>
+                é investir em marcenaria que une desempenho, sofisticação e respeito à natureza.
+              </p>
+            </div>
+          </div>
 
-  <!-- ─── PORQUE ESCOLHER A PARKET ─── -->
- <section id="porque-escolher" class="porque-section">
-  <div class="porque-inner">
-    <h2 class="porque-title fade-up">Por que escolher <span translate="no" class="notranslate">Parket</span>?</h2>
+          <div class="sobre-stats fade" role="list">
+            <div class="stat" role="listitem">
+              <span class="stat-num">50<sup>+</sup></span>
+              <span class="stat-label">anos de tradição</span>
+            </div>
+            <div class="stat" role="listitem">
+              <span class="stat-num">FSC</span>
+              <span class="stat-label">madeira certificada</span>
+            </div>
+            <div class="stat" role="listitem">
+              <span class="stat-num">100<sup>%</sup></span>
+              <span class="stat-label">madeira natural</span>
+            </div>
+          </div>
+        </div>
 
-    <div class="multicamadas-text">
-      <p class="fade-up" style="font-size: 19.2px; text-align: center; max-width: 44rem; margin: 0 auto 1.75rem;">
-        Vivemos em uma era marcada pela velocidade e pelo excesso de informação. Nesse cenário, reconhecer a verdadeira qualidade tornou-se cada vez mais raro. A excelência está nos detalhes, na tradição e no cuidado dedicado à criação de cada peça de marcenaria em madeira nobre, desenvolvida para atravessar gerações.
-      </p>
+        <div class="sobre-col-medal" aria-hidden="true">
+          <div class="medal-sticky">
+            <div class="tronco-medal" id="tronco-medal">
+              <svg id="rings" viewBox="-540 -540 1080 1080" xmlns="http://www.w3.org/2000/svg"></svg>
+            </div>
+          </div>
+        </div>
+      </div>
 
-      <p class="fade-up" style="font-size: 19.2px; text-align: center; max-width: 44rem; margin: 0 auto 1.75rem;">
-        Valorizar o conhecimento, o trabalho artesanal e a qualidade é preservar a autenticidade, a beleza e a durabilidade. Esperamos que este guia tenha ajudado a responder à principal pergunta: por que escolher <span translate="no" class="notranslate">Parket</span>?
-      </p>
     </div>
-  </div>
-</section>
-
-  <!-- ─── ARVORE ─── -->
-  <section id="arvore" class="arvore-section">
-    <img src="imagens descritivas/Arvore.png" alt="Árvore" class="arvore-img fade-up" data-mouse-parallax="40" loading="eager" decoding="async">
   </section>
 
   <!-- ─── ESCOLHA UM PRODUTO ─── -->
@@ -134,65 +160,98 @@
   <!-- ─── PRODUCT SECTIONS (injected) ─── -->
   <main id="products" class="relative z-10 bg-black"></main>
 
-  <!-- ─── MADEIRA MULTICAMADAS ─── -->
-  <section id="multicamadas" class="multicamadas-section">
-    <div class="multicamadas-inner">
-      <p class="multicamadas-line fade-up">Madeira multicamadas.</p>
-      <p class="multicamadas-line fade-up">O que há por trás dela?</p>
-      <p class="multicamadas-line multicamadas-accent fade-up">Estrutura tecnológica</p>
-      <p class="multicamadas-line multicamadas-accent fade-up">e mecânica de ponta.</p>
-      <img src="imagens descritivas/Camadas.png" alt="Madeira multicamadas" class="multicamadas-img fade-up" data-mouse-parallax="40" loading="lazy" decoding="async">
-      <div class="multicamadas-text">
-        <p class="fade-up">Se você acredita que aparência e essência devem caminhar juntas, está no lugar certo. As marcenarias <span translate="no" class="notranslate">Parket</span> unem beleza, sofisticação e tecnologia em cada detalhe. Assim como em um carro esportivo de alta performance, onde o design impressiona, mas é a engenharia que garante segurança, estabilidade e desempenho, uma marcenaria de excelência também vai muito além da superfície. Por trás da estética refinada das marcenarias <span translate="no" class="notranslate">Parket</span> existe uma tecnologia estrutural desenvolvida para proporcionar maior estabilidade, durabilidade e conforto. É essa combinação entre aparência impecável e qualidade construtiva que faz toda a diferença.</p>
+  <!-- ═══ 02 TECNOLOGIA · animação de camadas por scroll ═══ -->
+  <section data-screen-label="Tecnologia animada" id="tech-scroll">
+    <div class="tech-sticky">
+      <div class="tech-head">
+        <div>
+          <h2 class="tech-title">Você chamaria isso simplesmente de <span class="tech-accent">marcenaria de madeira</span>?
+          </h2>
+        </div>
+        <span class="tech-hint">Continue rolando ↓</span>
       </div>
-    </div>
+      <div class="tech-body">
+        <!-- palco 3D -->
+        <div class="tech-stage">
+          <div class="tech-stack">
+            <div data-plank="0"></div>
+            <div data-plank="1"></div>
+            <div data-plank="2"></div>
+            <div data-plank="3"></div>
+          </div>
+          <div class="tech-plank-shadow" data-plank-shadow></div>
+        </div>
+        <!-- legendas sequenciais -->
+        <div class="tech-labels">
+          <div data-tech-label="0">
+            <div class="tech-label-head"><span class="tech-label-num">01</span>
+              <h3 class="tech-label-name">Camada nobre</h3>
+            </div>
+            <p class="tech-label-text">Madeira tropical brasileira selecionada. É ela que define cor, textura e desenho
+              natural da peça. Recebe acabamento em Verniz UV ou Laca OIL.</p>
+          </div>
+          <div data-tech-label="1">
+            <div class="tech-label-head"><span class="tech-label-num">02</span>
+              <h3 class="tech-label-name">Lamelas cruzadas</h3>
+            </div>
+            <p class="tech-label-text">Camadas coladas com os veios em direções alternadas: uma trava a outra e
+              neutraliza a expansão e a contração natural da madeira.</p>
+          </div>
+          <div data-tech-label="2">
+            <div class="tech-label-head"><span class="tech-label-num">03</span>
+              <h3 class="tech-label-name">Colagem estrutural</h3>
+            </div>
+            <p class="tech-label-text">Adesivo de alta resistência une as camadas, protege contra a umidade e sustenta a
+              estabilidade do conjunto ao longo do tempo.</p>
+          </div>
+          <div data-tech-label="3">
+            <div class="tech-label-head"><span class="tech-label-num">04</span>
+              <h3 class="tech-label-name">Especificações</h3>
+            </div>
+            <p class="tech-label-text">Construção multicamadas que une estabilidade dimensional e beleza — para
+              portas e móveis que atravessam o tempo. Acabamento em Verniz UV ou Laca OIL.</p>
+          </div>
+          <div data-tech-label="4">
+            <div class="tech-label-head">
+              <h3 class="tech-label-name">O Resultado</h3>
+            </div>
+            <p class="tech-label-text">100% madeira tropical brasileira, com estabilidade e durabilidade superiores.
+              Beleza na superfície, engenharia por dentro.</p>
+          </div>
+        </div>
+      </div>
 
-    <div class="camadas-block" data-mouse-parallax-host>
-      <div class="camadas-text" data-mouse-parallax="40">
-        <p class="camadas-line fade-up">Você chamaria</p>
-        <p class="camadas-line fade-up">isso</p>
-        <p class="camadas-line fade-up">simplesmente</p>
-        <p class="camadas-line fade-up">de marcenaria de madeira?</p>
-      </div>
-      <div class="camadas-img-wrap">
-        <img src="CAMADAS_MADEIRAS.webp" alt="Camadas madeiras" class="camadas-img fade-up" data-mouse-parallax="-50" loading="lazy" decoding="async">
-        <img src="PLANTAS.png" alt="" aria-hidden="true" class="camadas-plantas fade-up" data-mouse-parallax="-50" loading="lazy" decoding="async">
-      </div>
     </div>
   </section>
 
-  <!-- ─── PARQUET TRADICIONAL OU ENGENHEIRADO ─── -->
-  <section id="tradicional-engenheirado" class="tradicional-section">
-    <div class="tradicional-inner">
-      <h2 class="tradicional-title fade-up">Madeira maciça ou engenheirada?</h2>
-      <img src="madeira.png" alt="Comparativo madeira maciça vs engenheirada" class="tradicional-img fade-up" data-mouse-parallax="30" loading="lazy" decoding="async">
-      <div class="multicamadas-text">
-        <p class="fade-up">Existem tantos tipos diferentes de marcenarias de madeira no mercado hoje em dia – diferentes dimensões, tipos de madeira e acabamentos – que pode ser muito confuso. É fundamental não se guiar apenas por critérios estéticos. As marcenarias de madeira são naturalmente procuradas por sua beleza e pela sensação de bem-estar que transmitem. Mas nunca se esqueça de que são um componente técnico importante do seu projeto e que fatores como estabilidade dimensional, resistência e durabilidade desempenham um papel crucial. É por isso que você deve fazer uma distinção importante entre a madeira maciça e a madeira engenheirada.</p>
+  <!-- ─── TEXTURAS · réguas que trocam com navegação lateral ─── -->
+  <section data-screen-label="Texturas" id="texturas" class="texturas-scroll" aria-label="Texturas das espécies">
+    <div class="texturas-stage">
+      <div class="texturas-copy">
+        <span class="texturas-eyebrow">Texturas</span>
+        <h2 class="texturas-nome" id="texturas-nome" aria-live="polite">&nbsp;</h2>
+        <p class="texturas-frase" id="texturas-desc" aria-live="polite">&nbsp;</p>
+        <p class="texturas-contador"><span id="texturas-atual">01</span><span class="texturas-sep">/</span><span
+            id="texturas-total">14</span></p>
       </div>
-
-      <div class="tradicional-sub">
-        <h3 class="tradicional-subtitle fade-up">Madeira maciça</h3>
-        <img src="estavel.png" alt="Madeira maciça" class="tradicional-img fade-up" data-mouse-parallax="30" loading="lazy" decoding="async">
-        <div class="multicamadas-text">
-          <p class="fade-up">A madeira maciça nada mais é do que uma peça inteiriça, sem qualquer tratamento que possa aumentar sua estabilidade. O que é uma vantagem em um móvel antigo, por exemplo, é uma limitação tecnológica em marcenarias, onde a madeira é sinônimo de tensão e movimento. Essa falta de tratamento a torna especialmente sensível a mudanças de umidade e, portanto, sujeita a empenamento. E, à medida que a espessura da peça aumenta, essa reação tende a se acentuar. O risco é o aparecimento de rachaduras ou fendas antiestéticas e até mesmo, em casos mais extremos, o desprendimento. É por isso que seu uso não é recomendado em ambientes sujeitos a grandes variações de umidade.</p>
-        </div>
+      <div class="texturas-palco">
+        <button class="texturas-seta texturas-seta--prev" type="button" data-dir="-1" aria-label="Textura anterior">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4 7 12l8 8" /></svg>
+        </button>
+        <div class="texturas-regua" id="texturas-regua" aria-hidden="true"></div>
+        <button class="texturas-seta texturas-seta--next" type="button" data-dir="1" aria-label="Próxima textura">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8" /></svg>
+        </button>
+        <p class="texturas-dica" aria-hidden="true">
+          <span class="texturas-dica-icone">
+            <svg viewBox="0 0 40 12" aria-hidden="true">
+              <path d="M6 6h28M6 6l4-4M6 6l4 4M34 6l-4-4M34 6l-4 4" />
+            </svg>
+          </span>
+          <span>Deslize para os lados</span>
+        </p>
       </div>
-
-      <div class="tradicional-sub">
-        <h3 class="tradicional-subtitle fade-up">Madeira engenheirada</h3>
-        <img src="Engenheirado.png" alt="Madeira engenheirada" class="tradicional-img fade-up" data-mouse-parallax="30" loading="lazy" decoding="async">
-        <div class="multicamadas-text">
-          <p class="fade-up">A madeira engenheirada é feita 100% de madeira pura, com uma estrutura desenvolvida para unir beleza e desempenho. Sua camada superior valoriza a aparência natural da madeira, enquanto a base proporciona maior estabilidade e resistência às variações de umidade. Essa tecnologia permite peças maiores e mais estáveis, oferecendo mais sofisticação estética e melhor desempenho técnico em diferentes aplicações.</p>
-        </div>
-      </div>
-
-      <div class="tradicional-sub">
-        <h3 class="tradicional-subtitle fade-up">Como a madeira reage?</h3>
-        <img src="porta.webp" alt="Reação da madeira à umidade e temperatura" class="tradicional-img is-porta fade-up" data-mouse-parallax="30" loading="lazy" decoding="async">
-        <div class="multicamadas-text">
-          <p class="fade-up">A madeira é um elemento vivo e, como tal, sensível, reagindo constantemente ao ambiente circundante. É especialmente sensível às variações de umidade e, até certo ponto, adapta-se, ajustando-se lenta e imperceptivelmente por meio de uma série de movimentos que, a longo prazo, alteram suas dimensões. É fácil perceber como essa resposta natural pode ser um problema quando aplicada em marcenarias, regularmente sujeitas a variações de temperatura e umidade. Felizmente, pesquisas trouxeram soluções para esse problema. Com a evolução da madeira engenheirada moderna, beleza e segurança finalmente podem coexistir em perfeita harmonia.</p>
-        </div>
-      </div>
+      <div class="texturas-trilha" aria-hidden="true"><span id="texturas-trilha-fill"></span></div>
     </div>
   </section>
 
@@ -345,7 +404,7 @@
   </div>
 
   <script>window.PARKET_FILTER = 'portas';</script>
-  <script defer src="index.js?v=1"></script>
+  <script defer src="index.js?v=2"></script>
   <script defer src="catalogo.js?v=1"></script>
 </body>
 
